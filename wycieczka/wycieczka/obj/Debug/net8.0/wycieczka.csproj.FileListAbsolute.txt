@@ -1,0 +1,14 @@
+C:\Users\5m\source\repos\wycieczka\wycieczka\bin\Debug\net8.0\wycieczka.exe
+C:\Users\5m\source\repos\wycieczka\wycieczka\bin\Debug\net8.0\wycieczka.deps.json
+C:\Users\5m\source\repos\wycieczka\wycieczka\bin\Debug\net8.0\wycieczka.runtimeconfig.json
+C:\Users\5m\source\repos\wycieczka\wycieczka\bin\Debug\net8.0\wycieczka.dll
+C:\Users\5m\source\repos\wycieczka\wycieczka\bin\Debug\net8.0\wycieczka.pdb
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.AssemblyInfoInputs.cache
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.AssemblyInfo.cs
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.csproj.CoreCompileInputs.cache
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.dll
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\refint\wycieczka.dll
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.pdb
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\wycieczka.genruntimeconfig.cache
+C:\Users\5m\source\repos\wycieczka\wycieczka\obj\Debug\net8.0\ref\wycieczka.dll
